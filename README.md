@@ -2,6 +2,10 @@
 
 > **Order food from any AI assistant, over MCP.**  
 > Built for India AI Open — Round 2 (AI Engineer · Build).
+>
+> 🌐 **Live App**: https://twiggy-genie-yq7n.onrender.com  
+> 🔌 **Remote MCP Endpoint**: `https://twiggy-genie-yq7n.onrender.com/mcp`  
+> 🎟️ **Test Token Endpoint**: `POST https://twiggy-genie-yq7n.onrender.com/api/eval/token`
 
 Twiggy Genie is a full-stack TypeScript application bundling:
 1. **Twiggy Commerce API** — 120 restaurants & 3,000 dishes across 6 Indian cities (Bengaluru, Mumbai, Delhi, Hyderabad, Chennai, Pune), auth & user safety profiles, distance-based ETA calculation, carts, single-use confirmation flow, and a live order lifecycle simulator pushed over SSE.
